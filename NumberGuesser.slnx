@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="NumberGuesser.Tests/NumberGuesser.Tests.csproj" />
+  <Project Path="NumberGuesser/NumberGuesser.csproj" />
+</Solution>
