@@ -1,5 +1,7 @@
 # Number Guesser
 
+[![Tests](https://github.com/CTTDuy/NumberGuesser/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/CTTDuy/NumberGuesser/actions/workflows/tests.yml?query=branch%3Amaster)
+
 A console game in C#: guess a number from 1 to 10, with a hint after each wrong guess.
 
 ```bash
